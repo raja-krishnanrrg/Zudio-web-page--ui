@@ -1,0 +1,179 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Futura PT',cursive;
+
+}
+
+.navi ul li 
+{  
+    display:inline;
+    padding: 20px;
+    font-size:18px;
+      color: #fff;
+      
+}
+.navi
+{
+    margin-left:35%;
+    text-decoration: none;
+    margin-top: 28px;
+    padding: 10px;
+
+}
+.logo img
+{
+    width: 250px;
+    height: 60px;
+    padding: 10px;
+    margin-left: 30px;
+    padding-top: 10px;
+}
+.header{
+    display: flex;
+    background-color: black;
+    height: 80px;
+    position: sticky;
+}
+.navi a
+{
+    text-decoration: none;
+        color: #fff;
+}
+.bi-chevron-double-right{
+    width: 5px;
+    height: 5px;
+}
+.storelocator{
+    padding: 20px;
+}
+.containersublocator span a{
+    text-decoration: none;
+    color: black;
+}
+.states{
+    width: 330px;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 2px;
+}
+.statecity{
+    display: flex;
+     font-family: 'Courier New', Courier, monospace;
+     justify-content: center;
+}
+.selectcity{
+    margin-left: 20px;
+}
+.zudiostore{
+    
+     justify-items: center;
+     background-color: rgb(239, 235, 235);
+     height: 185px;
+     align-content: space-between;
+     margin-top: 20px;
+}
+
+.zudiostore h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 28px;  
+}
+.stores h1
+{
+     margin-left: 40%;
+     font-family: 'Times New Roman', Times, serif;
+    font-size: 28px;   
+}
+.overallstorescontainer{
+    margin-top: 20px;
+}
+.box01{
+    height:180px;
+    width:600px;
+    background-color: rgb(239, 235, 235);
+    padding: 20px;
+    padding-top: 7px;    
+}
+.box01 h1 h4 {
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.flexingstores01{
+    display: flex;
+    
+}
+.flexingstores02
+{
+    display: flex;
+    margin-top: 5px;
+}
+.box02{
+    height:180px;
+    width:600px ;
+    background-color: rgb(239, 235, 235);
+    padding: 20px;
+    padding-top: 7px;
+    margin-left: 5px;
+     
+}
+.box02 , h3, h4 {
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.moredetails{
+    height: 30px;
+    width: 130px;
+    background-color: black;
+    color: #fff;
+}
+/* footer section css code */
+ .footer{
+    display: flex;
+    background-color: black;
+    color: white;
+    height: 100px;
+    z-index: -1;
+    padding-top: 20px;
+ }
+ .copyrights02{
+    margin-left: 300px;
+    padding: 30px;
+ }
+  .copyrights01{
+    margin-left: 45px;
+       padding: 30px; 
+ }
+  .copyrights01 h4
+  {
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  } 
+
+
+
+ /*pagination section*/
+ .pagination {
+  display: inline-block;
+    margin-left:40%;
+}
+
+.pagination a {
+  color: black;
+  float: left;
+  padding: 8px 16px;
+  text-decoration: none;
+  transition: background-color .3s;
+
+}
+
+.pagination a.active {
+  background-color: black;
+  color: white;
+}
+
+.pagination a:hover:not(.active) {background-color: #ddd;}
+
+ /* hovering color change section*/
+  .navi ul li :hover
+ {
+     color: gray;
+ }
